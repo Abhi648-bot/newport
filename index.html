@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Thiruvonam 2026 — Onam Celebration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ivory: #FBF6EA;
+  --ivory-deep: #F3EAD6;
+  --deep-green: #1B4332;
+  --deep-green-soft: #2D5D46;
+  --gold: #C9971A;
+  --gold-soft: #E3B94D;
+  --maroon: #7A2E2E;
+  --marigold: #E8871E;
+  --ink: #2B2118;
+  --shadow: rgba(43,33,24,0.14);
+  --font-display: 'Rozha One', serif;
+  --font-body: 'Karla', sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+}
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  color: var(--deep-green);
+  margin: 0;
+}
+a { color: inherit; }
+img, video { max-width: 100%; display: block; }
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+.eyebrow {
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-size: .72rem;
+  color: var(--maroon);
+}
+.kasavu-border {
+  height: 14px;
+  width: 100%;
+  background: repeating-linear-gradient(90deg, var(--maroon) 0 6px, var(--gold) 6px 10px, transparent 10px 22px);
+  background-color: var(--ivory-deep);
+  opacity: .85;
+}
+.kasavu-border.thick { height: 22px; }
+
+/* Header & Mobile Nav */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(251,246,234,0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(122,46,46,0.15);
+}
+nav.wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+.brand {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--deep-green);
+}
+.brand span { color: var(--marigold); }
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .95rem;
+  color: var(--ink);
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: border-color .2s;
+}
+.nav-links a:hover, .nav-links a:focus-visible { border-color: var(--marigold); }
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: var(--deep-green);
+  cursor: pointer;
+  padding: 4px;
+  line-height: 1;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  padding: 60px 0 80px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at top right, var(--ivory-deep), var(--ivory) 60%);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('band.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.12;
+  pointer-events: none;
+  z-index: 1;
+}
+.hero .wrap {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: center;
+  text-align: center;
+}
+.hero-copy .eyebrow { margin-bottom: 14px; }
+.hero-copy h1 {
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  line-height: 1.1;
+}
+.hero-copy h1 em {
+  font-style: normal;
+  color: var(--marigold);
+}
+.hero-copy p {
+  margin: 20px auto 30px;
+  font-size: 1.05rem;
+  max-width: 48ch;
+  color: #4a3d30;
+}
+.btn-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.btn {
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: .95rem;
+  text-decoration: none;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease;
+  touch-action: manipulation;
+}
+.btn:hover, .btn:active { transform: translateY(-2px); }
+.btn-primary {
+  background: var(--marigold);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(232,135,30,0.35);
+}
+.btn-primary:hover, .btn-primary:active { box-shadow: 0 10px 22px rgba(232,135,30,0.45); }
+.btn-outline {
+  background: transparent;
+  border-color: var(--deep-green);
+  color: var(--deep-green);
+}
+.btn-outline:hover, .btn-outline:active {
+  background: var(--deep-green);
+  color: #fff;
+}
+
+.pookalam-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1/1;
+  max-width: 360px;
+  margin: 0 auto;
+}
+.pookalam-stage svg { width: 100%; height: 100%; }
+.ring {
+  transform-origin: 200px 200px;
+  opacity: 0;
+  transform: scale(.4) rotate(-25deg);
+  animation: bloom .9s cubic-bezier(.2,.9,.3,1) forwards;
+}
+.ring1 { animation-delay: .05s; }
+.ring2 { animation-delay: .28s; }
+.ring3 { animation-delay: .5s; }
+.ring4 { animation-delay: .72s; }
+@keyframes bloom { to { opacity: 1; transform: scale(1) rotate(0deg); } }
+.petal {
+  position: absolute;
+  top: -24px;
+  font-size: 1.1rem;
+  opacity: .85;
+  pointer-events: none;
+  animation: fall linear infinite;
+}
+@keyframes fall {
+  0% { transform: translateY(0) translateX(0) rotate(0deg); opacity: 0; }
+  10% { opacity: .85; }
+  100% { transform: translateY(560px) translateX(var(--drift, 20px)) rotate(340deg); opacity: 0; }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.reveal.in { opacity: 1; transform: none; }
+
+section { padding: 64px 0; }
+.section-head {
+  max-width: 640px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
+.section-head h2 {
+  font-size: clamp(2rem, 4vw, 2.7rem);
+  margin-top: 8px;
+}
+.section-head p { color: #4a3d30; margin-top: 12px; }
+
+/* Story & Schedule */
+.story {
+  background: var(--deep-green);
+  color: #F3EAD6;
+}
+.story .section-head h2 { color: #F7E9C6; }
+.story .section-head p { color: #CFE0D5; }
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+.story-card {
+  position: relative;
+  height: 320px;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid rgba(247,233,198,0.25);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+.story-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease, filter 0.4s ease;
+}
+.story-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(27,67,50,0.95) 0%, rgba(27,67,50,0.7) 50%, transparent 85%);
+  opacity: 0.7;
+  transition: opacity 0.4s ease;
+}
+.story-card .num {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: #F7E9C6;
+  z-index: 2;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+  margin: 0;
+  line-height: 1.2;
+}
+.story-card-content {
+  position: absolute;
+  inset: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  z-index: 3;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  overflow-y: auto;
+}
+.story-card-content h3 { color: var(--gold-soft); font-size: 1.2rem; margin: 0 0 6px; }
+.story-card-content p { color: #F3EAD6; font-size: 0.88rem; margin: 0; line-height: 1.4; }
+.story-card-content ul { margin: 6px 0 0; padding-left: 18px; color: #F3EAD6; font-size: 0.85rem; }
+.story-card-content ul li { margin-bottom: 3px; }
+
+.story-card:hover, .story-card:focus-within, .story-card.touch-active {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.35);
+  border-color: var(--gold-soft);
+}
+.story-card:hover .story-card-img, .story-card:focus-within .story-card-img, .story-card.touch-active .story-card-img {
+  transform: scale(1.08);
+  filter: brightness(0.75);
+}
+.story-card:hover .story-card-overlay, .story-card:focus-within .story-card-overlay, .story-card.touch-active .story-card-overlay { opacity: 0.95; }
+.story-card:hover .num, .story-card:focus-within .num, .story-card.touch-active .num { opacity: 0; transform: translateY(-10px); }
+.story-card:hover .story-card-content, .story-card:focus-within .story-card-content, .story-card.touch-active .story-card-content { opacity: 1; transform: translateY(0); }
+
+/* Gallery Section */
+.gallery { position: relative; overflow: hidden; }
+.gallery::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('band.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.12;
+  pointer-events: none;
+  z-index: 1;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 140px;
+  gap: 12px;
+  position: relative;
+  z-index: 2;
+}
+.gallery-item {
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-end;
+  background: linear-gradient(135deg, var(--ivory-deep), #e7d9b8);
+  border: 1px solid rgba(122,46,46,0.15);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.gallery-item img, .gallery-item video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.gallery-item.video-item img.poster {
+  z-index: 2;
+  opacity: 1;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.gallery-item.video-item video {
+  z-index: 1;
+}
+.gallery-item.video-item:hover img.poster {
+  opacity: 0;
+}
+
+.gallery-item:hover, .gallery-item:active {
+  transform: scale(1.02);
+  box-shadow: 0 6px 16px var(--shadow);
+  z-index: 2;
+}
+.gallery-item .tag {
+  position: relative;
+  z-index: 3;
+  padding: 8px 10px;
+  font-size: .75rem;
+  font-weight: 700;
+  color: var(--maroon);
+  background: rgba(251,246,234,0.92);
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+.gallery-item .type-badge {
+  font-size: 0.65rem;
+  padding: 2px 5px;
+  border-radius: 3px;
+  background: var(--marigold);
+  color: #fff;
+  text-transform: uppercase;
+}
+.gallery-note {
+  text-align: center;
+  margin-top: 20px;
+  font-size: .88rem;
+  color: #7a6a52;
+  position: relative;
+  z-index: 2;
+}
+
+/* Dynamic Responsive Media Modal */
+.media-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(10, 10, 10, 0.92);
+  backdrop-filter: blur(12px);
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.media-modal.active { display: flex; }
+.modal-content {
+  position: relative;
+  width: auto;
+  max-width: 90vw;
+  background: #0d0d0d;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.9);
+  border: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  color: #fff;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 15;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+  transition: color 0.2s;
+}
+.modal-close:hover { color: var(--gold-soft); }
+.modal-body {
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+}
+.modal-body img {
+  max-height: 75vh;
+  max-width: 90vw;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.modal-body video {
+  max-height: 70vh;
+  max-width: 90vw;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  background: #000;
+  display: block;
+}
+
+.mx-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  background: #0d0d0d;
+  padding: 12px 16px;
+  color: #e0e0e0;
+}
+.mx-btn {
+  background: none;
+  border: none;
+  outline: none;
+  color: #e0e0e0;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s, transform 0.1s;
+}
+.mx-btn:hover { color: var(--gold-soft); transform: scale(1.08); }
+
+.mx-slider, .mx-vol {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+.mx-slider { flex-grow: 1; height: 16px; }
+.mx-vol { width: 60px; height: 16px; }
+
+.mx-slider::-webkit-slider-runnable-track, .mx-vol::-webkit-slider-runnable-track {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+}
+.mx-slider::-webkit-slider-thumb, .mx-vol::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 11px;
+  width: 11px;
+  border-radius: 50%;
+  background: var(--gold-soft);
+  margin-top: -4px;
+  box-shadow: 0 0 6px rgba(227, 185, 77, 0.5);
+}
+
+.mx-slider::-moz-range-track, .mx-vol::-moz-range-track {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+}
+.mx-slider::-moz-range-thumb, .mx-vol::-moz-range-thumb {
+  height: 11px;
+  width: 11px;
+  border-radius: 50%;
+  background: var(--gold-soft);
+  border: none;
+}
+
+/* Location & Maps */
+.location .wrap {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+.location-card {
+  background: var(--ivory-deep);
+  border: 1px solid rgba(122,46,46,0.15);
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  justify-content: center;
+}
+.loc-row { display: flex; gap: 14px; align-items: flex-start; }
+.loc-row .ico { font-size: 1.2rem; }
+.loc-row h4 { margin: 0 0 4px; font-family: var(--font-body); font-weight: 700; font-size: .95rem; color: var(--deep-green); }
+.loc-row p { margin: 0; font-size: .9rem; color: #4a3d30; }
+.map-frame {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(122,46,46,0.15);
+  min-height: 280px;
+}
+.map-frame iframe { width: 100%; height: 100%; min-height: 280px; border: 0; }
+
+/* Sponsors Tier */
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+.tier {
+  border: 1px solid rgba(122,46,46,0.18);
+  border-radius: 8px;
+  padding: 24px 20px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+}
+.tier.featured {
+  border-color: var(--marigold);
+  box-shadow: 0 10px 24px rgba(232,135,30,0.18);
+}
+.tier.featured::before {
+  content: 'Most chosen';
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  background: var(--marigold);
+  color: #fff;
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.tier .tier-name { font-family: var(--font-display); font-size: 1.3rem; color: var(--deep-green); }
+.tier .tier-price { font-weight: 700; color: var(--maroon); font-size: 1.05rem; }
+.tier ul { margin: 0; padding-left: 18px; font-size: .88rem; color: #4a3d30; flex-grow: 1; }
+.tier ul li { margin-bottom: 6px; }
+.tier .btn { text-align: center; width: 100%; padding: 12px 18px; font-size: .88rem; }
+
+/* Contact Section */
+.contact { background: var(--ivory-deep); }
+.contact .wrap {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+.contact-info h3 { font-size: 1.35rem; margin-bottom: 12px; }
+.contact-info p { color: #4a3d30; font-size: .92rem; }
+.contact-info .loc-row { margin-top: 20px; }
+form { display: grid; gap: 16px; }
+.form-row { display: grid; grid-template-columns: 1fr; gap: 16px; }
+label { font-size: .82rem; font-weight: 700; color: var(--deep-green); display: block; margin-bottom: 6px; }
+input, select, textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid rgba(122,46,46,0.25);
+  font-family: var(--font-body);
+  font-size: .95rem;
+  background: #fff;
+  color: var(--ink);
+  -webkit-appearance: none;
+  appearance: none;
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--marigold); outline-offset: 1px; }
+textarea { min-height: 110px; resize: vertical; }
+.form-status { font-size: .85rem; font-weight: bold; min-height: 1.2em; }
+
+/* Detailed Footer Section */
+footer {
+  background: var(--deep-green);
+  color: #CFE0D5;
+  padding: 60px 0 30px;
+  font-size: .9rem;
+  border-top: 3px solid var(--gold);
+}
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  margin-bottom: 40px;
+}
+.footer-about h4 {
+  color: var(--gold-soft);
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+.footer-about p {
+  line-height: 1.65;
+  color: #D3E2D8;
+  margin: 0 0 14px;
+  max-width: 52ch;
+}
+.footer-about .footer-desc-tag {
+  font-size: 0.85rem;
+  color: var(--gold-soft);
+  font-style: italic;
+  display: block;
+}
+.footer-links h5, .footer-contact h5 {
+  color: var(--gold-soft);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  margin: 0 0 14px;
+}
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-links a {
+  color: #CFE0D5;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--marigold); }
+.footer-contact p { margin: 0 0 8px; color: #CFE0D5; line-height: 1.5; }
+.footer-contact a { color: var(--gold-soft); text-decoration: none; }
+.footer-bottom {
+  text-align: center;
+  padding-top: 28px;
+  border-top: 1px solid rgba(247,233,198,0.15);
+  font-size: .85rem;
+  color: #A8C4B2;
+}
+
+@media (min-width: 600px) {
+  .story-grid { grid-template-columns: repeat(2, 1fr); }
+  .sponsor-grid { grid-template-columns: repeat(2, 1fr); }
+  .form-row { grid-template-columns: 1fr 1fr; }
+  .footer-content { grid-template-columns: 2fr 1fr 1fr; }
+}
+
+@media (min-width: 880px) {
+  .hero .wrap { grid-template-columns: 1.05fr .95fr; text-align: left; }
+  .btn-row { justify-content: flex-start; }
+  .pookalam-stage { max-width: 440px; }
+  .story-grid { grid-template-columns: repeat(3, 1fr); }
+  .gallery-grid { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 160px; }
+  .location .wrap { grid-template-columns: .9fr 1.1fr; }
+  .sponsor-grid { grid-template-columns: repeat(4, 1fr); }
+  .contact .wrap { grid-template-columns: .85fr 1.15fr; }
+}
+
+@media (max-width: 879px) {
+  .nav-toggle { display: block; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--ivory);
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border-bottom: 2px solid var(--gold);
+  }
+  .nav-links.active { display: flex; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ring { animation: none; opacity: 1; transform: none; }
+  .petal { animation: none; display: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <div class="brand">Onathira'26<span>.</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#story">Schedule</a></li>
+      <li><a href="#gallery">Program</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#sponsors">Sponsors</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Vydehi · Thiruvonam Day</p>
+      <h1>Let's Celebrate days of flowers,<br>feast with <em>Vydehi</em>.</h1>
+      <p>King Maveli returns once a year to see his people thrive. Join us for pookalam, Onasadya, rhythms. Celebrate the spirit of Onam with Vydehi Nursing Students—partner with us as a sponsor and be part of the joy!</p>
+      <div class="btn-row">
+        <a href="#sponsors" class="btn btn-primary">Become a Sponsor</a>
+        <a href="#gallery" class="btn btn-outline">View Gallery</a>
+      </div>
+    </div>
+    <div class="pookalam-stage" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <g class="ring ring1"><circle cx="200" cy="200" r="180" fill="none" stroke="#C9971A" stroke-width="3" stroke-dasharray="4 10"/></g>
+        <g class="ring ring2">
+          <g fill="#7A2E2E">
+            <circle cx="200" cy="50" r="16"/><circle cx="200" cy="350" r="16"/>
+            <circle cx="50" cy="200" r="16"/><circle cx="350" cy="200" r="16"/>
+            <circle cx="94" cy="94" r="14"/><circle cx="306" cy="94" r="14"/>
+            <circle cx="94" cy="306" r="14"/><circle cx="306" cy="306" r="14"/>
+          </g>
+        </g>
+        <g class="ring ring3"><circle cx="200" cy="200" r="110" fill="none" stroke="#E8871E" stroke-width="10" stroke-dasharray="26 14"/></g>
+        <g class="ring ring4">
+          <circle cx="200" cy="200" r="55" fill="#E3B94D"/>
+          <circle cx="200" cy="200" r="30" fill="#7A2E2E"/>
+          <circle cx="200" cy="200" r="10" fill="#F3EAD6"/>
+        </g>
+      </svg>
+      <span class="petal" style="left:8%;animation-duration:7s;--drift:30px;">&#10047;</span>
+      <span class="petal" style="left:35%;animation-duration:9s;animation-delay:1.5s;--drift:-20px;">&#10047;</span>
+      <span class="petal" style="left:62%;animation-duration:8s;animation-delay:.6s;--drift:16px;">&#10047;</span>
+      <span class="petal" style="left:82%;animation-duration:10s;animation-delay:2.2s;--drift:-24px;">&#10047;</span>
+    </div>
+  </div>
+</section>
+
+<div class="kasavu-border thick"></div>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow" style="color:var(--gold-soft)">The Schedule we celebrate</p>
+      <h2>Event Schedule</h2>
+      <p>Every year, Unwrapping the Magic of Onam: Flowers, Feasts, Games, and Melodies!</p>
+    </div>
+    <div class="story-grid">
+      <div class="story-card reveal" tabindex="0">
+        <img class="story-card-img" src="onam-in-kerala-jpg.webp" alt="Pookalam floral design">
+        <div class="story-card-overlay"></div>
+        <div class="num">Unleash the Festivities:-</div>
+        <div class="story-card-content">
+          <h3>Step into the ultimate Onam arena with Vydehi!!</h3>
+          <p>Get ready for an unforgettable Onam celebration as Vydehi brings high-energy festivities, soulful music, and an electrifying DJ performance with ABCD Band to light up the stage!</p>
+        </div>
+      </div>
+
+      <div class="story-card reveal" tabindex="0">
+        <img class="story-card-img" src="039A1591-scaled.jpg" alt="10:00 AM Program Begins">
+        <div class="story-card-overlay"></div>
+        <div class="num">10:00 AM — Inauguration</div>
+        <div class="story-card-content">
+          <h3>Inaugural Ceremony</h3>
+          <p>The Vydehi nursing students cordially invite you as we inaugurate today's grand celebration, bringing together the thrill of traditional Onam games and joyful community togetherness. Step into an atmosphere buzzing with energy, where ancient customs meet enthusiastic teamwork, creating an unforgettable experience that unites us all in the true spirit of Onam.</p>
+        </div>
+      </div>
+
+      <div class="story-card reveal" tabindex="0">
+        <img class="story-card-img" src="images (3).jpg" alt="11:00 AM Dance Performance">
+        <div class="story-card-overlay"></div>
+        <div class="num">11:00 AM — Dance</div>
+        <div class="story-card-content">
+          <h3>Cultural Showcase</h3>
+          <p>Get ready to feel the pure vibe as our dancers light up the stage with graceful Thiruvathira steps, energetic Naadan beats, and breathtaking rhythms that will bring the true soul of Kerala straight to your heart!</p>
+        </div>
+      </div>
+
+      <div class="story-card reveal" tabindex="0">
+        <img class="story-card-img" src="band.jpeg" alt="12:00 PM Onakali">
+        <div class="story-card-overlay"></div>
+        <div class="num">12:00 PM — Onakali</div>
+        <div class="story-card-content">
+          <h3>Traditional Games</h3>
+          <p>Thrilling competitive games to bring laughter and spirit to the day:</p>
+          <ul>
+            <li>Sundharik pott kuthal (Tug of War)</li>
+            <li>Kasera kali</li>
+            <li>Bun kadi</li>
+            <li>Ball pass</li>
+            <li>Vadam vali</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="story-card reveal" tabindex="0">
+        <img class="story-card-img" src="sadya.jpg" alt="1:30 PM Onasadya feast">
+        <div class="story-card-overlay"></div>
+        <div class="num">1:30 PM — Sadya</div>
+        <div class="story-card-content">
+          <h3>The Grand Onasadya</h3>
+          <p>Savoring rich traditions and timeless recipes served on banana leaves with over 20 traditional dishes, bringing community together in every bite.</p>
+        </div>
+      </div>
+
+      <div class="story-card reveal" tabindex="0">
+        <img class="story-card-img" src="band.jpeg" alt="2:30 PM DJ Remix">
+        <div class="story-card-overlay"></div>
+        <div class="num">2:30 PM — Musical Beats</div>
+        <div class="story-card-content">
+          <h3>DJ & Band Collaboration</h3>
+          <p>Electrifying live music and DJ remix session featuring ABCD Band and Vydehi performance keeping the energy high all day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Onathira '26</p>
+      <h2>Onathira — ABCD × <span style="color:#E8871E;">Vydehi</span></h2>
+      <p>A sensational live performance by ABCD Band in an exclusive collaboration with Vydehi—get ready for an energetic grand finale filled with electrifying rhythms, soul-stirring melodies, and non-stop celebration!</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item media-card video-item" data-type="video" data-src="vid1.mp4">
+        <img class="poster" src="live.jpg" alt="Opening set poster">
+        <video src="vid1.mp4" muted loop playsinline></video>
+        <span class="tag">Opening band set <span class="type-badge">Live</span></span>
+      </div>
+
+      <div class="gallery-item media-card" data-type="image" data-src="sadya.jpg">
+        <img src="sadya.jpg" alt="Onasadya feast thumbnail">
+        <span class="tag">Onasadya feast</span>
+      </div>
+
+      <div class="gallery-item media-card" data-type="image" data-src="live4.jpg">
+        <img src="live4.jpg" alt="Thumbi Thullal thumbnail">
+        <span class="tag">Vadam vali</span>
+      </div>
+
+      <div class="gallery-item media-card video-item" data-type="video" data-src="vid2.mp4">
+        <img class="poster" src="live1.jpg" alt="Band live poster">
+        <video src="vid2.mp4" muted loop playsinline></video>
+        <span class="tag">Band live <span class="type-badge">Special</span></span>
+      </div>
+
+      <div class="gallery-item media-card" data-type="image" data-src="live5.jpg">
+        <img src="live5.jpg" alt="Boat race day thumbnail">
+        <span class="tag">Kasera Kali</span>
+      </div>
+
+      <div class="gallery-item media-card video-item" data-type="video" data-src="vid4.mp4">
+        <img class="poster" src="live3.jpeg" alt="Community lunch poster">
+        <video src="vid4.mp4" muted loop playsinline></video>
+        <span class="tag">Community <span class="type-badge">Special</span></span>
+      </div>
+
+      <div class="gallery-item media-card video-item" data-type="video" data-src="vid3.mp4">
+        <img class="poster" src="live2.jpg" alt="Musical evening poster">
+        <video src="vid3.mp4" muted loop playsinline></video>
+        <span class="tag">Musical evening <span class="type-badge">Music</span></span>
+      </div>
+
+      <div class="gallery-item media-card" data-type="image" data-src="live6.jpg">
+        <img src="live6.jpg" alt="Evening lamps thumbnail">
+        <span class="tag">Cultural Showcase</span>
+      </div>
+    </div>
+    <p class="gallery-note">"Explore our favorite memories from Onathira ’26 and feel the beat of Vydehi × ABCD!"</p>
+  </div>
+</section>
+
+<!-- Pop-up Media Modal -->
+<div class="media-modal" id="mediaModal">
+  <div class="modal-content">
+    <span class="modal-close" id="modalClose">&times;</span>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="mx-controls" id="mxControls" style="display:none;">
+      <button class="mx-btn" id="mxPlay" title="Play/Pause">❚❚</button>
+      <button class="mx-btn" id="mxRewind" title="Rewind 5s">« 5s</button>
+      <button class="mx-btn" id="mxForward" title="Forward 5s">5s »</button>
+      <input type="range" class="mx-slider" id="mxProgress" value="0" min="0" max="100">
+      <button class="mx-btn" id="mxMute" title="Mute/Unmute">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+      </button>
+      <input type="range" class="mx-vol" id="mxVolume" value="1" min="0" max="1" step="0.1">
+    </div>
+  </div>
+</div>
+
+<div class="kasavu-border"></div>
+
+<section class="location" id="location">
+  <div class="wrap">
+    <div class="section-head reveal" style="grid-column: 1 / -1; max-width: none;">
+      <p class="eyebrow">Find us</p>
+      <h2>Where we celebrate</h2>
+    </div>
+    <div class="location-card reveal">
+      <div class="loc-row">
+        <span class="ico">&#128205;</span>
+        <div>
+          <h4>Venue</h4>
+          <p>Address : 147/1, Whitefield Main Rd, opposite Manipal Hospital 1, Varthur Kodi, Prestige Ozone, Whitefield, Bengaluru, Karnataka 560066</p>
+        </div>
+      </div>
+      <div class="loc-row">
+        <span class="ico">&#128337;</span>
+        <div>
+          <h4>Date &amp; time</h4>
+          <p>Thiruvonam Day, 10:30 AM onwards </p>
+        </div>
+      </div>
+      <div class="loc-row">
+        <span class="ico">&#9993;</span>
+        <div>
+          <h4>Questions</h4>
+          <p>Have questions? Use the contact form below and we'll get back to you shortly.</p>
+        </div>
+      </div>
+    </div>
+    <div class="map-frame reveal">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.21261298562!2d77.7467039!3d12.9582427!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae0d19c7771b25%3A0x234aea7e0113211f!2sBay%20Grill%20Bangalore!5e0!3m2!1sen!2sin!4v1785631511626!5m2!1sen!2sin" loading="lazy" allowfullscreen title="Event location map"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="sponsors" id="sponsors">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Support the celebration</p>
+      <h2>Sponsor Onam 2026</h2>
+      <p>Your support brings flowers, food and festivity to the whole community. Choose how you'd like to be part of it.</p>
+    </div>
+    <div class="sponsor-grid">
+      <div class="tier reveal">
+        <div class="tier-name">Community</div>
+        <div class="tier-price">₹2,000</div>
+        <ul>
+          <li>Name listed on our thank-you board</li>
+          <li>A share of the Onasadya feast</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Sponsor this</a>
+      </div>
+      <div class="tier reveal">
+        <div class="tier-name">Silver</div>
+        <div class="tier-price">₹5,000</div>
+        <ul>
+          <li>Logo on event banners</li>
+          <li>Mention during the program</li>
+          <li>Two feast invitations</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Sponsor this</a>
+      </div>
+      <div class="tier featured reveal">
+        <div class="tier-name">Gold</div>
+        <div class="tier-price">₹10,000</div>
+        <ul>
+          <li>Prime logo placement on stage backdrop</li>
+          <li>Announced as a Gold Sponsor</li>
+          <li>Four feast invitations</li>
+          <li>Featured photo on this website</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Sponsor this</a>
+      </div>
+      <div class="tier reveal">
+        <div class="tier-name">Title Sponsor</div>
+        <div class="tier-price">₹20,000+</div>
+        <ul>
+          <li>"Presented by" credit everywhere</li>
+          <li>Speaking moment at the event</li>
+          <li>Full table for your guests</li>
+          <li>Year-round thanks on our site</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Sponsor this</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="kasavu-border"></div>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-info reveal">
+      <p class="eyebrow">Get in touch</p>
+      <h3>Sponsor us or say hello</h3>
+      <p>Whether you want to partner with us as a sponsor, join as a volunteer, or ask a general question, drop us a message and it will be sent directly to our inbox!</p>
+      <div class="loc-row">
+        <div>
+          <h4>✉ Email:</h4>
+          <p id="email-display">benbasilbenny@gmail.com</p>
+          <br>
+          <h4>📞 Contact no:</h4>
+          <p id="contact-no-display">+91 98765 43210</p>
+        </div>
+      </div>
+    </div>
+    <form id="contact-form">
+      <div class="form-row">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+      </div>
+      <div>
+        <label for="reason">This is about</label>
+        <select id="reason" name="reason">
+          <option>General question</option>
+          <option>Becoming a sponsor</option>
+          <option>Volunteering</option>
+          <option>Media / press</option>
+        </select>
+      </div>
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required placeholder="Tell us a bit more..."></textarea>
+      </div>
+      <button type="submit" id="submitBtn" class="btn btn-primary" style="justify-self:start;">Send message</button>
+      <p class="form-status" id="form-status"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-content">
+      <div class="footer-about">
+        <h4>Onathira '26</h4>
+        <p><strong>Vydehi Nursing Students,</strong> in an exciting collaboration with ABCD Band, invite you to Onathira '26—a vibrant celebration filled with floral art, festive feasts, traditional games, and live music! Onam represents prosperity, harmony, and togetherness, and this special event gathers rich cultural heritage, friendly competition, delicious cuisine, and energetic performances all in one place.</p>
+        <span class="footer-desc-tag">Ponnonam Ashamsakal — Wishing you peace, joy, and abundance this Thiruvonam!</span>
+      </div>
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#story">Story &amp; Schedule</a></li>
+          <li><a href="#gallery">Program Highlights</a></li>
+          <li><a href="#location">Venue Map</a></li>
+          <li><a href="#sponsors">Sponsorship Tiers</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h5>Contact Details</h5>
+        <p><strong>Vydehi Campus</strong><br>Whitefield Main Road, Bengaluru, KA</p>
+        <p>Email: <a href="mailto:benbasilbenny@gmail.com">benbasilbenny@gmail.com</a></p>
+        <p>Contact: <a href="tel:+91 98765 43210">+91 9876543210</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Onathira — Vydehi Nursing Students &amp; ABCD Band. All rights reserved. Happy Onam! &#127752;</p>
+     <br><span style="font-family: 'Brush Script MT', 'Dancing Script', cursive; font-style: italic; font-size: 1.3rem;">Ap.</span></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Navigation
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+navToggle.addEventListener('click', () => navLinks.classList.toggle('active'));
+navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('active')));
+
+// Story card touch support
+document.querySelectorAll('.story-card').forEach(card => {
+  card.addEventListener('click', function() { this.classList.toggle('touch-active'); });
+});
+
+// Scroll Reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('in'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Contact Form Handler with Custom Status Pop-ups & 8s Disappearance Timer
+const RECEIVER_EMAIL = "benbasilbenny@gmail.com";
+document.getElementById('email-display').textContent = RECEIVER_EMAIL;
+
+const form = document.getElementById('contact-form');
+const statusDiv = document.getElementById('form-status');
+const submitBtn = document.getElementById('submitBtn');
+
+let statusTimer = null;
+
+function showStatusMessage(color, text) {
+  if (statusTimer) clearTimeout(statusTimer);
+  statusDiv.style.color = color;
+  statusDiv.textContent = text;
+  
+  // Clear pop-up message automatically after 8 seconds
+  statusTimer = setTimeout(() => {
+    statusDiv.textContent = '';
+  }, 8000);
+}
+
+form.addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById('name').value.trim();
+  const userEmail = document.getElementById('email').value.trim();
+  const reason = document.getElementById('reason').value;
+  const message = document.getElementById('message').value.trim();
+
+  const subject = encodeURIComponent(`[Onam 2026] ${reason} from ${name}`);
+  const body = encodeURIComponent(
+    `Name: ${name}\n` +
+    `Email: ${userEmail}\n` +
+    `Topic: ${reason}\n\n` +
+    `Message:\n${message}`
+  );
+
+  // Detect mobile device vs desktop/PC
+  const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+
+  if (isMobile) {
+    showStatusMessage('#555', 'Opening mail app...');
+    window.location.href = `mailto:${RECEIVER_EMAIL}?subject=${subject}&body=${body}`;
+
+    setTimeout(() => {
+      showStatusMessage('green', 'Mail opened successfully!');
+      form.reset();
+    }, 800);
+
+  } else {
+    showStatusMessage('#555', 'Opening Gmail...');
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${RECEIVER_EMAIL}&su=${subject}&body=${body}`;
+    window.open(gmailUrl, '_blank');
+
+    setTimeout(() => {
+      showStatusMessage('green', 'Gmail window opened successfully!');
+      form.reset();
+    }, 800);
+  }
+
+  // Final confirmation pop-up notice after action finishes
+  setTimeout(() => {
+    showStatusMessage('var(--deep-green)', 'Message send successfully, we’ll contact you shortly!');
+  }, 20000);
+});
+
+// Modal & Media Player Controls
+const mediaCards = document.querySelectorAll('.media-card');
+const mediaModal = document.getElementById('mediaModal');
+const modalBody = document.getElementById('modalBody');
+const modalClose = document.getElementById('modalClose');
+const mxControls = document.getElementById('mxControls');
+const mxPlay = document.getElementById('mxPlay');
+const mxRewind = document.getElementById('mxRewind');
+const mxForward = document.getElementById('mxForward');
+const mxProgress = document.getElementById('mxProgress');
+const mxMute = document.getElementById('mxMute');
+const mxVolume = document.getElementById('mxVolume');
+
+let activeVideo = null;
+
+mediaCards.forEach(card => {
+  const type = card.dataset.type;
+  const video = card.querySelector('video');
+  if (type === 'video' && video) {
+    card.addEventListener('mouseenter', () => video.play().catch(() => {}));
+    card.addEventListener('mouseleave', () => { 
+      video.pause(); 
+      video.currentTime = 0; 
+    });
+  }
+});
+
+function openMediaModal(card) {
+  const type = card.dataset.type;
+  const src = card.dataset.src;
+  modalBody.innerHTML = '';
+
+  if (type === 'video') {
+    const vid = document.createElement('video');
+    vid.src = src;
+    vid.playsInline = true;
+    vid.controls = false;
+    vid.autoplay = true;
+    vid.preload = 'auto';
+
+    modalBody.appendChild(vid);
+    mxControls.style.display = 'flex';
+    activeVideo = vid;
+
+    const playPromise = vid.play();
+    if (playPromise !== undefined) {
+      playPromise.then(() => {
+        mxPlay.textContent = '❚❚';
+      }).catch(err => {
+        vid.muted = true;
+        vid.play().then(() => {
+          mxPlay.textContent = '❚❚';
+        }).catch(e => console.error(e));
+      });
+    }
+
+    vid.addEventListener('timeupdate', () => {
+      if (vid.duration) mxProgress.value = (vid.currentTime / vid.duration) * 100;
+    });
+
+  } else {
+    const img = document.createElement('img');
+    img.src = src;
+    modalBody.appendChild(img);
+    mxControls.style.display = 'none';
+    activeVideo = null;
+  }
+  mediaModal.classList.add('active');
+}
+
+mediaCards.forEach(card => {
+  card.addEventListener('click', (e) => {
+    e.preventDefault();
+    openMediaModal(card);
+  });
+});
+
+function closeModal() {
+  mediaModal.classList.remove('active');
+  if (activeVideo) {
+    activeVideo.pause();
+    activeVideo = null;
+  }
+  modalBody.innerHTML = '';
+}
+
+modalClose.addEventListener('click', closeModal);
+mediaModal.addEventListener('click', (e) => { if (e.target === mediaModal) closeModal(); });
+
+mxPlay.addEventListener('click', () => {
+  if (activeVideo) {
+    if (activeVideo.paused) {
+      activeVideo.play();
+      mxPlay.textContent = '❚❚';
+    } else {
+      activeVideo.pause();
+      mxPlay.textContent = '▶️';
+    }
+  }
+});
+
+mxRewind.addEventListener('click', () => { if (activeVideo) activeVideo.currentTime -= 5; });
+mxForward.addEventListener('click', () => { if (activeVideo) activeVideo.currentTime += 5; });
+
+mxProgress.addEventListener('input', () => {
+  if (activeVideo && activeVideo.duration) {
+    activeVideo.currentTime = (mxProgress.value / 100) * activeVideo.duration;
+  }
+});
+
+const volHighSvg = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>`;
+const volMuteSvg = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>`;
+
+mxMute.addEventListener('click', () => {
+  if (activeVideo) {
+    activeVideo.muted = !activeVideo.muted;
+    mxMute.innerHTML = activeVideo.muted ? volMuteSvg : volHighSvg;
+  }
+});
+
+mxVolume.addEventListener('input', () => {
+  if (activeVideo) {
+    activeVideo.volume = mxVolume.value;
+    activeVideo.muted = (mxVolume.value == 0);
+    mxMute.innerHTML = activeVideo.muted ? volMuteSvg : volHighSvg;
+  }
+});
+</script>
+
+</body>
+</html>
